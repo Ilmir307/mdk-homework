@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="260" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 260" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="260"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-260)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="510" height="260" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="242" style="font-family: AssignmentArial; font-size: 11px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,484) scale(1,-1)">Strategy: подмена алгоритма экспорта</text>
+			<rect x="10" y="140" width="120" height="65" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="56.177734375" y="177.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,355) scale(1,-1)">Клиент</text>
+			<text x="29.917480468749993" y="167.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,335) scale(1,-1)">выбирает стратегию</text>
+			<rect x="195" y="140" width="130" height="65" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="247.39384765625" y="177.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,355) scale(1,-1)">Report</text>
+			<text x="238.29248046875" y="167.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,335) scale(1,-1)">render(text)</text>
+			<rect x="380" y="130" width="120" height="85" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="419.21943359375" y="182.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,365) scale(1,-1)">«interface»</text>
+			<text x="424.126953125" y="172.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,345) scale(1,-1)">Exporter</text>
+			<text x="418.76005859375" y="162.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,325) scale(1,-1)">export(text)</text>
+			<rect x="170" y="25" width="135" height="50" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="213.45869140625" y="50.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,100) scale(1,-1)">TextExporter</text>
+			<rect x="365" y="25" width="135" height="50" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="407.99521484375" y="50.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,100) scale(1,-1)">HtmlExporter</text>
+			<path d="M 130,172.5 L 195,172.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="195 172.5, 189.8038 175.5, 189.8038 169.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="149.660400390625" y="179.5" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,359) scale(1,-1)">создаёт</text>
+			<path d="M 325,172.5 L 380,172.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="380 172.5, 374.8038 175.5, 374.8038 169.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="334.044677734375" y="179.5" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,359) scale(1,-1)">делегирует</text>
+			<path d="M 237.5,75 L 440,130 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="440 130, 434.1992 131.5332, 435.7718 125.7429" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="322.0087890625" y="109.5" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,219) scale(1,-1)">реализует</text>
+			<path d="M 432.5,75 L 440,130 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="440 130, 436.3254 125.2568, 442.2704 124.4462" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="419.5087890625" y="109.5" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,219) scale(1,-1)">реализует</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,107 @@
+$ git init -b main
+Initialized empty Git repository in C:/Users/dy/Desktop/Мдк 0202/КНН/МДК/МДК 02.01/Новые задания 2026-12-25/2061/.git/
+
+
+$ git config user.name Учебный пример
+
+
+$ git config user.email student@example.invalid
+
+
+$ git add .gitignore factorial.py stats.py main.py test_factorial.py
+
+
+$ git commit -m Add factorial and documented statistics modules
+[main (root-commit) 534c4f7] Add factorial and documented statistics modules
+ 5 files changed, 76 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 factorial.py
+ create mode 100644 main.py
+ create mode 100644 stats.py
+ create mode 100644 test_factorial.py
+
+
+$ git switch -c feature/input-contract
+Switched to a new branch 'feature/input-contract'
+
+
+$ git add factorial.py stats.py test_stats.py
+
+
+$ git commit -m Add a tested spread statistic on the feature branch
+[feature/input-contract bdacfb0] Add a tested spread statistic on the feature branch
+ 3 files changed, 24 insertions(+)
+ create mode 100644 test_stats.py
+
+
+$ git switch main
+Switched to branch 'main'
+
+
+$ git merge --no-ff feature/input-contract -m Merge reviewed input contract documentation
+Merge made by the 'ort' strategy.
+ factorial.py  |  2 ++
+ stats.py      |  7 +++++++
+ test_stats.py | 15 +++++++++++++++
+ 3 files changed, 24 insertions(+)
+ create mode 100644 test_stats.py
+
+
+$ git init --bare C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\remote.git
+Initialized empty Git repository in C:/Users/dy/Desktop/Мдк 0202/new_assignments/_git_checks/2061/remote.git/
+
+
+$ git remote add origin C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\remote.git
+
+
+$ git push -u origin main
+branch 'main' set up to track 'origin/main'.
+To C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\remote.git
+ * [new branch]      main -> main
+
+
+$ git clone --branch main C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\remote.git C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\peer
+Cloning into 'C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\peer'...
+done.
+
+
+$ git config user.name Учебный пример
+
+
+$ git config user.email student@example.invalid
+
+
+$ git add CHANGELOG.md
+
+
+$ git commit -m Add changelog in a second clone
+[main 87f9b97] Add changelog in a second clone
+ 1 file changed, 3 insertions(+)
+ create mode 100644 CHANGELOG.md
+
+
+$ git push origin main
+To C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\remote.git
+   559b558..87f9b97  main -> main
+
+
+$ git pull --ff-only
+Updating 559b558..87f9b97
+Fast-forward
+ CHANGELOG.md | 3 +++
+ 1 file changed, 3 insertions(+)
+ create mode 100644 CHANGELOG.md
+From C:\Users\dy\Desktop\Мдк 0202\new_assignments\_git_checks\2061\remote
+   559b558..87f9b97  main       -> origin/main
+
+
+$ git log --oneline --graph --all -8
+* 87f9b97 Add changelog in a second clone
+*   559b558 Merge reviewed input contract documentation
+|\  
+| * bdacfb0 Add a tested spread statistic on the feature branch
+|/  
+* 534c4f7 Add factorial and documented statistics modules
+
+
+$ git bundle create history.bundle --all

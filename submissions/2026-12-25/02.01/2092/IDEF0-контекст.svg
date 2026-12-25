@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="510" height="300" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="282" style="font-family: AssignmentArial; font-size: 11px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,564) scale(1,-1)">A-0: создавать и продавать ПО</text>
+			<rect x="185" y="120" width="150" height="75" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="254.86279296875" y="162.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,325) scale(1,-1)">A0</text>
+			<text x="215.8302734375" y="152.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,305) scale(1,-1)">Создать и продать ПО</text>
+			<text x="20.561523437499993" y="152.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,305) scale(1,-1)">Потребность клиента</text>
+			<text x="400.4447265625" y="152.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,305) scale(1,-1)">Лицензия и поддержка</text>
+			<text x="188.00117187499998" y="247.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,495) scale(1,-1)">Договор, бюджет, политика качества</text>
+			<text x="172.51777343749998" y="47.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,95) scale(1,-1)">Разработка, продажи, маркетинг, поддержка</text>
+			<path d="M 120,152.5 L 185,157.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="185 157.5, 179.5891 160.0926, 180.0492 154.1103" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="141.984619140625" y="162.0" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,324) scale(1,-1)">I: вход</text>
+			<path d="M 335,157.5 L 385,152.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="385 152.5, 380.1281 156.0021, 379.5311 150.0319" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="345.218994140625" y="162.0" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,324) scale(1,-1)">O: выход</text>
+			<path d="M 260,225 L 260,195 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="260 195, 263 200.1962, 257 200.1962" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="236.306640625" y="217.0" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,434) scale(1,-1)">C: управление</text>
+			<path d="M 260,75 L 260,120 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="260 120, 257 114.8038, 263 114.8038" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="239.19140625" y="104.5" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,209) scale(1,-1)">M: механизм</text>
+		</g>
+	</g>
+</svg>

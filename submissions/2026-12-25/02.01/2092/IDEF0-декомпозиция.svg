@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="285" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 285" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="285"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-285)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="510" height="285" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="267" style="font-family: AssignmentArial; font-size: 11px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,534) scale(1,-1)">A0: декомпозиция функций</text>
+			<rect x="10" y="180" width="110" height="65" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="59.86279296875" y="217.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,435) scale(1,-1)">A1</text>
+			<text x="29.189257812499996" y="207.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,415) scale(1,-1)">Привлечь клиента</text>
+			<rect x="135" y="135" width="110" height="65" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="184.86279296875" y="172.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,345) scale(1,-1)">A2</text>
+			<text x="153.67041015625" y="162.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,325) scale(1,-1)">Согласовать заказ</text>
+			<path d="M 120,212.5 L 135,167.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="135 167.5, 136.2029 173.3782, 130.5108 171.4808" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="94.689208984375" y="197.0" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,394) scale(1,-1)">Данные и результат</text>
+			<rect x="260" y="90" width="110" height="65" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="309.86279296875" y="132.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,265) scale(1,-1)">A3</text>
+			<text x="286.63974609375" y="122.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,245) scale(1,-1)">Разработать и</text>
+			<text x="295.3412109375" y="112.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,225) scale(1,-1)">поставить</text>
+			<path d="M 245,167.5 L 260,122.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="260 122.5, 261.2029 128.3782, 255.5108 126.4808" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="219.689208984375" y="152.0" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,304) scale(1,-1)">Данные и результат</text>
+			<rect x="385" y="45" width="110" height="65" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="434.86279296875" y="82.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,165) scale(1,-1)">A4</text>
+			<text x="411.23779296875" y="72.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,145) scale(1,-1)">Поддерживать</text>
+			<path d="M 370,122.5 L 385,77.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="385 77.5, 386.2029 83.37819, 380.5108 81.48082" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="344.689208984375" y="107.0" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,214) scale(1,-1)">Данные и результат</text>
+		</g>
+	</g>
+</svg>

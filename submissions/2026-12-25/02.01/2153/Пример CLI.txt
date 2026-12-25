@@ -1,0 +1,17 @@
+$ python main.py create guide-001 Иван Петров 2 125.50
+ID: 1
+
+$ python main.py list
+1 | Иван Петров | 2 | 12550 | NEW
+
+$ python main.py status 1 CONFIRMED
+Статус изменён
+
+$ python main.py total
+Сумма: 251.00 RUB
+
+$ python main.py status 1 CANCELLED
+Статус изменён
+
+$ python main.py total
+Сумма: 0.00 RUB

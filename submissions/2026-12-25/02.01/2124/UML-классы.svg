@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="390" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 390" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="390"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-390)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="510" height="390" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="372" style="font-family: AssignmentArial; font-size: 11px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,744) scale(1,-1)">UML: классы и кратности</text>
+			<rect x="10" y="250" width="125" height="95" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="54.295214843749996" y="307.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,615) scale(1,-1)">Customer</text>
+			<text x="60.008691406249994" y="297.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,595) scale(1,-1)">+id: int</text>
+			<text x="52.541796874999996" y="287.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,575) scale(1,-1)">+name: str</text>
+			<rect x="190" y="235" width="150" height="125" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="254.26416015625" y="317.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,635) scale(1,-1)">Order</text>
+			<text x="252.50869140625" y="307.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,615) scale(1,-1)">+id: int</text>
+			<text x="237.101171875" y="297.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,595) scale(1,-1)">+status: Status</text>
+			<text x="234.3080078125" y="287.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,575) scale(1,-1)">+total(): Decimal</text>
+			<text x="245.9810546875" y="277.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,555) scale(1,-1)">+confirm()</text>
+			<rect x="185" y="30" width="160" height="125" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="246.0958984375" y="107.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,215) scale(1,-1)">OrderItem</text>
+			<text x="241.0673828125" y="97.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,195) scale(1,-1)">+quantity: int</text>
+			<text x="228.70322265624998" y="87.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,175) scale(1,-1)">+unitPrice: Decimal</text>
+			<text x="227.536328125" y="77.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,155) scale(1,-1)">+subtotal(): Decimal</text>
+			<rect x="10" y="40" width="145" height="115" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="68.0255859375" y="112.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,225) scale(1,-1)">Product</text>
+			<text x="70.00869140625" y="102.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,205) scale(1,-1)">+id: int</text>
+			<text x="62.541796874999996" y="92.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,185) scale(1,-1)">+name: str</text>
+			<text x="39.903222656249994" y="82.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,165) scale(1,-1)">+currentPrice: Decimal</text>
+			<rect x="370" y="150" width="135" height="100" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="412.759375" y="210.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,420) scale(1,-1)">OrderService</text>
+			<text x="409.84111328125" y="200.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,400) scale(1,-1)">+createOrder()</text>
+			<text x="406.56396484375" y="190.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,380) scale(1,-1)">+changeStatus()</text>
+			<path d="M 135,297.5 L 190,297.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 143,302.5 L 143,292.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 178,297.5 L 190,292.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 178,297.5 L 190,297.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 178,297.5 L 190,302.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="171.0" cy="297.5" r="3" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="148.048828125" y="305.5" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,611) scale(1,-1)">1 — 0..*</text>
+			<path d="M 265,235 L 265,155 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="265 235, 269 229, 265 223, 261 229" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="250.548828125" y="203.0" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,406) scale(1,-1)">1 — 1..*</text>
+			<path d="M 155,97.5 L 185,92.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 163.713146,101.116778 L 162.069156,91.252838 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 173.163273,94.472788 L 184.178005,87.56803 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 173.163273,94.472788 L 185,92.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 173.163273,94.472788 L 185.821995,97.43197 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="166.25851544718927" cy="95.6235807588018" r="3" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="155.548828125" y="103.0" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,206) scale(1,-1)">1 — 0..*</text>
+			<path d="M 437.5,250 L 340,297.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="340 297.5, 343.3574 292.5273, 345.9852 297.9212" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="370.43310546875" y="280.75" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,561) scale(1,-1)">использует</text>
+		</g>
+	</g>
+</svg>

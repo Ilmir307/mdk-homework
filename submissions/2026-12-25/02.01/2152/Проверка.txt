@@ -1,0 +1,8 @@
+Исходный flake8:
+original.py:6:1: W391 blank line at end of file
+
+После:
+Замечаний нет
+
+......                                                                   [100%]
+6 passed in 0.02s

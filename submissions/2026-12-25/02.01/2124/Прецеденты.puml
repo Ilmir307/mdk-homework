@@ -1,0 +1,15 @@
+@startuml
+left to right direction
+actor Покупатель
+actor Менеджер
+rectangle "Система заказов" {
+  usecase "Оформить заказ" as Create
+  usecase "Посмотреть статус" as View
+  usecase "Изменить статус" as Change
+  usecase "Проверить наличие" as Stock
+}
+Покупатель -- Create
+Покупатель -- View
+Менеджер -- Change
+Create ..> Stock : <<include>>
+@enduml

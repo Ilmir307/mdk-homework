@@ -1,0 +1,18 @@
+@startuml
+actor Покупатель
+participant UI
+participant OrderService
+database Repository
+Покупатель -> UI: submit(cart)
+UI -> OrderService: createOrder(cart)
+OrderService -> Repository: BEGIN; reserve; save
+alt товар доступен и запись успешна
+  Repository --> OrderService: COMMIT; order_id
+  OrderService --> UI: order_id, NEW
+  UI --> Покупатель: подтверждение
+else ошибка или нет товара
+  Repository --> OrderService: ROLLBACK
+  OrderService --> UI: ошибка без частичного заказа
+  UI --> Покупатель: исправьте данные или повторите
+end
+@enduml

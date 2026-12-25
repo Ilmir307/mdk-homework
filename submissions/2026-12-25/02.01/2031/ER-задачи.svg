@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="370" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 370" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="370"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-370)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="510" height="370" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="352" style="font-family: AssignmentArial; font-size: 11px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,704) scale(1,-1)">ER системы задач</text>
+			<rect x="10" y="240" width="130" height="90" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="52.591113281249996" y="295.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,590) scale(1,-1)">APP_USER</text>
+			<text x="54.4552734375" y="285.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,570) scale(1,-1)">PK user_id</text>
+			<text x="51.188378906249994" y="275.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,550) scale(1,-1)">name, active</text>
+			<rect x="360" y="240" width="130" height="90" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="405.3986328125" y="295.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,590) scale(1,-1)">PROJECT</text>
+			<text x="400.01943359375" y="285.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,570) scale(1,-1)">PK project_id</text>
+			<text x="414.49384765625" y="275.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,550) scale(1,-1)">name</text>
+			<rect x="185" y="60" width="150" height="150" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="249.03037109375" y="160.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,320) scale(1,-1)">TASK</text>
+			<text x="239.9228515625" y="150.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,300) scale(1,-1)">PK task_id</text>
+			<text x="235.2552734375" y="140.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,280) scale(1,-1)">FK project_id</text>
+			<text x="231.04912109375" y="130.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,260) scale(1,-1)">FK assignee_id</text>
+			<text x="230.81943359375" y="120.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,240) scale(1,-1)">title, description</text>
+			<text x="228.94296875" y="110.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,220) scale(1,-1)">due_date, status</text>
+			<rect x="180" y="250" width="150" height="100" rx="4" ry="0" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="214.6283203125" y="320.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,640) scale(1,-1)">PROJECT_MEMBER</text>
+			<text x="215.07744140625" y="310.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,620) scale(1,-1)">PK project_id,user_id</text>
+			<text x="230.2552734375" y="300.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,600) scale(1,-1)">FK project_id</text>
+			<text x="234.69111328125" y="290.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,580) scale(1,-1)">FK user_id</text>
+			<text x="247.99658203125" y="280.0" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,560) scale(1,-1)">role</text>
+			<path d="M 140,285 L 180,300 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 145.735016,292.490633 L 149.246251,283.127342 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 168.76405,295.786519 L 181.755617,295.318354 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 168.76405,295.786519 L 180,300 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 168.76405,295.786519 L 178.244383,304.681646 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="162.20974562618815" cy="293.32865460982055" r="3" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="145.548828125" y="300.5" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,601) scale(1,-1)">1 — 0..*</text>
+			<path d="M 360,285 L 330,300 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 350.608514,284.105573 L 355.08065,293.049845 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 340.733126,294.633437 L 332.236068,304.472136 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 340.733126,294.633437 L 330,300 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 340.733126,294.633437 L 327.763932,295.527864 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="346.9941166289984" cy="291.5029416855008" r="3" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="330.548828125" y="300.5" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,601) scale(1,-1)">1 — 0..*</text>
+			<path d="M 425,240 L 335,135 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 423.589952,230.67199 L 415.997386,237.179904 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 342.809496,144.111079 L 331.203717,138.253957 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 342.809496,144.111079 L 335,135 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 342.809496,144.111079 L 338.796283,131.746043 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="347.3650360956634" cy="149.42587544494063" r="3" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="365.548828125" y="195.5" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,391) scale(1,-1)">1 — 0..*</text>
+			<path d="M 75,240 L 185,135 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 84.239223,238.092972 L 77.334466,230.859416 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 176.319733,143.285709 L 181.547621,131.383222 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 176.319733,143.285709 L 185,135 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 176.319733,143.285709 L 188.452379,138.616778 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<circle cx="171.25624466127212" cy="148.1190391869675" r="3" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="115.548828125" y="195.5" style="font-family: AssignmentArial; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,391) scale(1,-1)">1 — 0..*</text>
+		</g>
+	</g>
+</svg>

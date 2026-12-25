@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="350" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 350" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="350"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-350)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="510" height="350" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="12" y="332" style="font-family: AssignmentArial; font-size: 11px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,664) scale(1,-1)">UML: прецеденты системы заказов</text>
+			<circle cx="55.0" cy="285" r="7" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,278 L 55,257 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 40,270 L 70,270 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 55,257 L 42,243 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 55,257 L 68,243 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32.1994140625" y="230" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,460) scale(1,-1)">Покупатель</text>
+			<circle cx="55.0" cy="115" r="7" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 55,108 L 55,87 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 40,100 L 70,100 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 55,87 L 42,73 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 55,87 L 68,73 Z" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="34.5783203125" y="60" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,120) scale(1,-1)">Менеджер</text>
+			<ellipse cx="260.0" cy="267.5" rx="75.0" ry="27.5" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="227.7330078125" y="267.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,535) scale(1,-1)">Оформить заказ</text>
+			<ellipse cx="260.0" cy="177.5" rx="75.0" ry="27.5" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="222.96494140624998" y="177.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,355) scale(1,-1)">Посмотреть статус</text>
+			<ellipse cx="260.0" cy="87.5" rx="75.0" ry="27.5" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="227.4048828125" y="87.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,175) scale(1,-1)">Изменить статус</text>
+			<ellipse cx="432.5" cy="267.5" rx="67.5" ry="27.5" style="stroke: rgb(17%,38%,49%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,96%,97%); fill-rule: evenodd;"/>
+			<text x="393.95966796875" y="267.5" style="font-family: AssignmentArial; font-size: 8.4px;fill: rgb(7%,16%,21%); stroke:none;" transform="translate(0,535) scale(1,-1)">Проверить наличие</text>
+			<path d="M 105,265 L 185,267.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="185 267.5, 179.7127 270.3362, 179.9001 264.3392" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<path d="M 55,235 L 185,177.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="185 177.5, 181.4615 182.3455, 179.0344 176.8583" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<path d="M 105,95 L 185,87.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="185 87.5, 180.1066 90.97192, 179.5465 84.99811" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<path d="M 335,267.5 L 365,267.5 Z" style="stroke: rgb(20%,35%,43%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="365 267.5, 359.8038 270.5, 359.8038 264.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(20%,35%,43%); fill-rule: evenodd;"/>
+			<text x="335.015625" y="274.5" style="font-family: AssignmentArial; font-size: 7px;fill: rgb(13%,23%,29%); stroke:none;" transform="translate(0,549) scale(1,-1)">«include»</text>
+		</g>
+	</g>
+</svg>
