@@ -1,0 +1,28 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Контрольные точки внедрения
+start
+:Дни 1–3: обследование\nобъём, владелец, критерии;
+:Дни 4–10: стенд и репетиция\nкопия → перенос → сверка;
+:Дни 11–13: обучение\nпоказ → практика → проверка;
+:Дни 14–16: пилот\n5 операторов, обратная связь;
+if (Критерии готовности выполнены?) then (да)
+  :День 17: окно запуска\nзаморозка старой записи и сверка;
+  if (Контроль успешен?) then (да)
+    :Дни 18–22: поддержка\nметрики и передача эксплуатации;
+  else (нет)
+    :Стоп записи; экспорт новых операций;\nрешение владельца об откате;
+  endif
+else (нет)
+  :Исправления, повторная проверка\nи перенос запуска;
+endif
+stop
+@enduml

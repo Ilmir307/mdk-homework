@@ -1,0 +1,66 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Оформление заказа, резерв и асинхронная оплата
+autonumber
+actor Покупатель as C
+boundary "Форма заказа" as UI
+control OrderService as S
+database "БД заказов и остатков" as DB
+participant "Платёжный провайдер" as P
+C -> UI : оформить(корзина)
+UI -> S : placeOrder(customerId, items, requestKey)
+S -> S : проверить данные и права
+S -> DB : BEGIN; найти requestKey
+alt точный повтор запроса
+  DB --> S : ранее созданный заказ
+  S -> DB : COMMIT (без новых записей)
+  S --> UI : тот же orderId
+else ключ новый
+  S -> DB : условно зарезервировать все остатки\nи получить цены в транзакции
+  alt недостаточно товара или ошибка записи
+    DB --> S : конфликт / ошибка
+    S -> DB : ROLLBACK
+    S --> UI : отказ без заказа и резерва
+  else все остатки доступны
+    S -> DB : INSERT Order(NEW), OrderItem[]\nсо снимками цен и уникальным ключом
+    S -> DB : COMMIT
+    S --> UI : orderId, сумма, NEW
+  end
+end
+UI --> C : показать результат оформления
+group Оплата только существующего NEW
+  C -> UI : оплатить(orderId)
+  UI -> S : startPayment(orderId)
+  S -> P : создать платёж с ключом orderId
+  P --> UI : ссылка оплаты
+  P -> S : подтверждённое событие(eventId, orderId)
+  S -> S : проверить подлинность\nштатной библиотекой провайдера
+  S -> DB : BEGIN; уникальный eventId;\nсверка суммы и текущего статуса
+  alt подтверждённая оплата, событие новое
+    S -> DB : INSERT Payment; NEW -> PAID; COMMIT
+  else отказ оплаты
+    S -> DB : записать FAILED; NEW сохраняется; COMMIT
+    note right of DB
+      Резерв до повторной попытки или TTL.
+      По истечении TTL отдельная транзакция
+      отменяет NEW и освобождает резерв.
+    end note
+  else событие уже обработано
+    S -> DB : COMMIT без повторного перехода
+  end
+  S --> P : событие принято
+  UI -> S : getOrder(orderId)
+  S -> DB : SELECT доступного заказа
+  DB --> S : состояние
+  S --> UI : NEW / PAID / CANCELLED
+  UI --> C : показать текущее состояние
+end
+@enduml

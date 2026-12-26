@@ -1,0 +1,43 @@
+$ python main.py --database demo.sqlite3 create demo-1 Анна 2 125.50
+ID: 1
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 list
+1 | Анна | 2 | 12550 | NEW
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 total
+Сумма: 0.00 RUB
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 create demo-1 Анна 2 125.50
+ID: 1
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 status 1 CONFIRMED
+Статус изменён
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 total
+Сумма: 251.00 RUB
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 status 1 CANCELLED
+Статус изменён
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 total
+Сумма: 0.00 RUB
+Код завершения: 0
+
+$ python main.py --database demo.sqlite3 status 1 CONFIRMED
+Ошибка: Недопустимый переход статуса
+Код завершения: 1
+
+$ python main.py --database demo.sqlite3 create demo-2 Анна 0 10
+Ошибка: Количество вне диапазона 1..1000000
+Код завершения: 1
+
+$ python main.py --database demo.sqlite3 list
+1 | Анна | 2 | 12550 | CANCELLED
+Код завершения: 0

@@ -1,0 +1,60 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Управление заказами: классы и кратности
+hide empty methods
+class Customer {
+  +id: UUID
+  +email: str
+}
+class Order {
+  +id: UUID
+  +requestKey: str {unique}
+  +status: OrderStatus
+  +total(): Money
+  +confirmPayment(eventId): void
+  +cancel(): void
+}
+class OrderItem {
+  +quantity: int {>0}
+  +unitPrice: Money
+}
+class Product {
+  +id: UUID
+  +name: str
+  +currentPrice: Money
+  +available: int {>=0}
+}
+class Payment {
+  +id: UUID
+  +providerEventId: str {unique}
+  +amount: Money
+  +status: PaymentStatus
+}
+class OrderService {
+  +placeOrder(customerId, items, key): Order
+  +confirmPayment(orderId, eventId): void
+}
+Customer "1" -- "0..*" Order : оформляет
+Order "1" *-- "1..*" OrderItem : содержит
+OrderItem "0..*" --> "1" Product : товар
+Order "1" -- "0..*" Payment : попытки оплаты
+OrderService ..> Order : создаёт / изменяет
+OrderService ..> Product : резервирует
+note bottom of OrderItem
+  Позиция принадлежит ровно одному заказу.
+  Товар существует независимо от позиции.
+  unitPrice — снимок цены при оформлении.
+end note
+note right of Payment
+  История платежей хранится независимо:
+  каскадное удаление не моделируется.
+end note
+@enduml

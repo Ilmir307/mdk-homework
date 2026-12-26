@@ -1,0 +1,19 @@
+classDiagram
+direction TB
+class Exporter {
+    <<interface>>
+    +export(text: str) str
+}
+class Report {
+    +strategy: Exporter
+    +render(text: str) str
+}
+class TextExporter {
+    +export(text: str) str
+}
+class HtmlExporter {
+    +export(text: str) str
+}
+Report "0..*" --> "1" Exporter : strategy
+Exporter <|.. TextExporter
+Exporter <|.. HtmlExporter

@@ -1,0 +1,20 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title От потребности к проверяемой регистрации
+start
+:Исходная потребность:\n«регистрировать пользователей»;
+:29148: уточнить контекст,\nвходы и наблюдаемые результаты;
+:REG-01: создать запись\nREG-02/03: обработать дубль и ввод;
+:REG-04/05: целостность и конкуренция\nREG-06/07: удобство и время;
+:Привязать сценарии приёмки\nк каждому ID;
+:Согласовать с заказчиком\nи управлять изменениями;
+stop
+@enduml

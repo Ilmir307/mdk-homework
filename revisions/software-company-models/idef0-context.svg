@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="820" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 820" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="820"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-820)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="820" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="326.83154296875" y="790" style="font-family: AssignmentArial; font-size: 22px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1580) scale(1,-1)">IDEF0 A-0: создавать, продавать и сопровождать ПО</text>
+			<rect x="400" y="340" width="400" height="150" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="517.1328125" y="430.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,860) scale(1,-1)">Создавать, продавать</text>
+			<text x="526.43359375" y="409.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,818) scale(1,-1)">и сопровождать ПО</text>
+			<text x="590.21484375" y="388.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,776) scale(1,-1)">A0</text>
+			<path d="M 30,415 L 400,415 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="400 415, 390.6063 418.429, 390.6063 411.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="128.572265625" y="435" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,870) scale(1,-1)">I: потребности, обращения</text>
+			<path d="M 800,415 L 1170,415 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1170 415, 1160.606 418.429, 1160.606 411.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="896.90087890625" y="435" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,870) scale(1,-1)">O: релизы, ответы, лицензии</text>
+			<path d="M 600,680 L 600,490 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="600 490, 603.429 499.3937, 596.571 499.3937" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="476.204833984375" y="710" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1420) scale(1,-1)">C: договоры, бюджет, политика качества</text>
+			<path d="M 600,130 L 600,340 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="600 340, 596.571 330.6063, 603.429 330.6063" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="395.833984375" y="95" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,190) scale(1,-1)">M: маркетинг, продажи, разработка, поддержка; CRM, репозиторий</text>
+			<text x="352.40478515625" y="45" style="font-family: AssignmentArial; font-size: 15px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,90) scale(1,-1)">ICOM: вход слева, управление сверху, выход справа, механизм снизу.</text>
+		</g>
+	</g>
+</svg>

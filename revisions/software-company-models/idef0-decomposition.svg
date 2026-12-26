@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1360" height="970" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1360 970" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1360" height="970"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-970)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1360" height="970" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="463.88330078125" y="940" style="font-family: AssignmentArial; font-size: 22px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1880) scale(1,-1)">IDEF0 A0: декомпозиция бизнес-процесса</text>
+			<rect x="110" y="670" width="240" height="110" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="220.21484375" y="740.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1480) scale(1,-1)">A1</text>
+			<text x="158.03125" y="719.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1438) scale(1,-1)">Исследовать спрос</text>
+			<text x="156.515625" y="698.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1396) scale(1,-1)">и привлечь клиента</text>
+			<path d="M 230,850 L 230,780 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="230 780, 233.429 789.3937, 226.571 789.3937" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="183.611328125" y="865" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1730) scale(1,-1)">План кампании</text>
+			<path d="M 230,605 L 230,670 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="230 670, 226.571 660.6063, 233.429 660.6063" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="179.913818359375" y="580" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1160) scale(1,-1)">Маркетинг, CRM</text>
+			<rect x="410" y="510" width="240" height="110" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="520.21484375" y="580.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1160) scale(1,-1)">A2</text>
+			<text x="456.5546875" y="559.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1118) scale(1,-1)">Согласовать объём</text>
+			<text x="452.69921875" y="538.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1076) scale(1,-1)">и заключить договор</text>
+			<path d="M 530,690 L 530,620 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="530 620, 533.429 629.3937, 526.571 629.3937" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="481.767333984375" y="705" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1410) scale(1,-1)">Условия и цены</text>
+			<path d="M 530,445 L 530,510 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="530 510, 526.571 500.6063, 533.429 500.6063" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="484.296875" y="420" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,840) scale(1,-1)">Продажи, CRM</text>
+			<rect x="710" y="350" width="240" height="110" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="820.21484375" y="420.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,840) scale(1,-1)">A3</text>
+			<text x="739.546875" y="399.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,798) scale(1,-1)">Разработать, проверить</text>
+			<text x="771.66796875" y="378.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,756) scale(1,-1)">и поставить ПО</text>
+			<path d="M 830,530 L 830,460 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="830 460, 833.429 469.3937, 826.571 469.3937" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="787.302490234375" y="545" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1090) scale(1,-1)">ТЗ и критерии</text>
+			<path d="M 830,285 L 830,350 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="830 350, 826.571 340.6063, 833.429 340.6063" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="784.953857421875" y="260" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,520) scale(1,-1)">Разработка, CI</text>
+			<rect x="1010" y="190" width="240" height="110" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(94%,96%,98%); fill-rule: evenodd;"/>
+			<text x="1120.21484375" y="260.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,520) scale(1,-1)">A4</text>
+			<text x="1047.7890625" y="239.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,478) scale(1,-1)">Оказывать поддержку</text>
+			<text x="1028.203125" y="218.0" style="font-family: AssignmentArial; font-size: 16px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,436) scale(1,-1)">и собирать обратную связь</text>
+			<path d="M 1130,370 L 1130,300 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1130 300, 1133.429 309.3937, 1126.571 309.3937" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="1078.8125" y="385" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,770) scale(1,-1)">SLA и регламент</text>
+			<path d="M 1130,125 L 1130,190 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1130 190, 1126.571 180.6063, 1133.429 180.6063" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="1072.1982421875" y="100" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,200) scale(1,-1)">Поддержка, трекер</text>
+			<path d="M 15,725 L 110,725 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="110 725, 100.6063 728.429, 100.6063 721.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="39.076171875" y="755" style="font-family: AssignmentArial; font-size: 12px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1510) scale(1,-1)">I: спрос</text>
+			<path d="M 350,725 L 375,725 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 375,725 L 375,565 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 375,565 L 410,565 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="410 565, 400.6063 568.429, 400.6063 561.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="367.78369140625" y="650" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1300) scale(1,-1)">лид</text>
+			<path d="M 650,565 L 680,565 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 680,565 L 680,405 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 680,405 L 710,405 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="710 405, 700.6063 408.429, 700.6063 401.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="664.9658203125" y="490" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,980) scale(1,-1)">заказ</text>
+			<path d="M 950,405 L 980,405 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 980,405 L 980,245 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 980,245 L 1010,245 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1010 245, 1000.606 248.429, 1000.606 241.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="961.3662109375" y="330" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,660) scale(1,-1)">релиз</text>
+			<path d="M 650,590 L 690,590 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 690,590 L 690,900 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 690,900 L 1320,900 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1320 900, 1310.606 903.429, 1310.606 896.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="1033.35595703125" y="915" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1830) scale(1,-1)">O: договор / лицензия</text>
+			<path d="M 950,430 L 995,430 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 995,430 L 995,740 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 995,740 L 1320,740 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1320 740, 1310.606 743.429, 1310.606 736.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="1048.310546875" y="755" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1510) scale(1,-1)">O: релиз и документация клиенту</text>
+			<path d="M 10,205 L 85,205 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 85,205 L 85,110 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 85,110 L 975,110 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 975,110 L 975,210 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 975,210 L 1010,210 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1010 210, 1000.606 213.429, 1000.606 206.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="594.44140625" y="122" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,244) scale(1,-1)">I: обращения клиента</text>
+			<path d="M 1250,245 L 1330,245 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="1330 245, 1320.606 248.429, 1320.606 241.571" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="1260.023193359375" y="265" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,530) scale(1,-1)">O: ответы</text>
+			<path d="M 1065,300 L 1065,860 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1065,860 L 230,860 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 230,860 L 230,780 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="230 780, 233.429 789.3937, 226.571 789.3937" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="576.536376953125" y="880" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,1760) scale(1,-1)">C: обратная связь о потребностях</text>
+			<path d="M 1010,225 L 965,225 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 965,225 L 965,370 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 965,370 L 950,370 Z" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="950 370, 959.3937 366.571, 959.3937 373.429" style="stroke: rgb(19%,33%,42%); stroke-linecap: butt; stroke-width: 1; fill: rgb(19%,33%,42%); fill-rule: evenodd;"/>
+			<text x="902.390869140625" y="190" style="font-family: AssignmentArial; font-size: 13px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,380) scale(1,-1)">I: дефект</text>
+			<text x="281.546875" y="60" style="font-family: AssignmentArial; font-size: 14px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,120) scale(1,-1)">Граничные I/O сбалансированы с A-0: входы и результаты агрегированы; договоры, бюджет и политика детализированы.</text>
+			<text x="275.09375" y="35" style="font-family: AssignmentArial; font-size: 14px;fill: rgb(8%,21%,29%); stroke:none;" transform="translate(0,70) scale(1,-1)">C (сверху) ограничивает выполнение; M (снизу) выполняет функцию. Релиз также передаётся клиенту (агрегированный O).</text>
+		</g>
+	</g>
+</svg>

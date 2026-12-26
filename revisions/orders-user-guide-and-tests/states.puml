@@ -1,0 +1,25 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Учёт заказов: допустимые состояния
+[*] --> NEW : создать
+NEW --> CONFIRMED : подтвердить
+NEW --> CANCELLED : отменить
+CONFIRMED --> CANCELLED : отменить
+CANCELLED --> [*]
+note right of CONFIRMED
+  В сумму отчёта входят
+  только CONFIRMED.
+end note
+note right of CANCELLED
+  Вернуться в CONFIRMED нельзя.
+  Удаления истории нет.
+end note
+@enduml

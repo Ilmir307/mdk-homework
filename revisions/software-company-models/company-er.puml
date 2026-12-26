@@ -1,0 +1,69 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Компания разработки ПО: ER (Crow's Foot)
+hide circle
+entity CLIENT {
+  * client_id : UUID <<PK>>
+  --
+  name : text
+  contact : text
+}
+entity LEAD {
+  * lead_id : UUID <<PK>>
+  --
+  * client_id : UUID <<FK>>
+  source : text
+  state : text
+}
+entity SALES_ORDER {
+  * order_id : UUID <<PK>>
+  --
+  * client_id : UUID <<FK>>
+  * lead_id : UUID <<FK>>
+  agreed_scope : text
+  state : text
+}
+entity PROJECT {
+  * project_id : UUID <<PK>>
+  --
+  * order_id : UUID <<FK, UNIQUE>>
+  budget : decimal
+  state : text
+}
+entity RELEASE {
+  * release_id : UUID <<PK>>
+  --
+  * project_id : UUID <<FK>>
+  version : text
+  released_at : datetime
+}
+entity TICKET {
+  * ticket_id : UUID <<PK>>
+  --
+  * client_id : UUID <<FK>>
+  * release_id : UUID <<FK>>
+  description : text
+  state : text
+}
+CLIENT ||--o{ LEAD : формирует
+CLIENT ||--o{ SALES_ORDER : заключает
+LEAD ||--o{ SALES_ORDER : конвертируется
+SALES_ORDER ||--o| PROJECT : инициирует
+PROJECT ||--o{ RELEASE : поставляет
+CLIENT ||--o{ TICKET : подаёт
+RELEASE ||--o{ TICKET : относится
+note bottom of PROJECT
+  Допущение: один индивидуальный проект на заказ.
+  До старта PROJECT может отсутствовать.
+  Клиент заказа совпадает с клиентом лида;
+  версия обращения принадлежит проекту клиента.
+end note
+@enduml

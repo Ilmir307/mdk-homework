@@ -1,0 +1,26 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Итеративный жизненный цикл
+start
+repeat
+  :Анализ\nпотребности и критерии;
+  :Проектирование\nконтракты и модель данных;
+  :Разработка\nвертикальное приращение;
+  :Испытания\nправила, интеграция, приёмка;
+  if (Приращение готово?) then (да)
+    :Пилот и поставка\nкопия, сверка, план возврата;
+    :Сопровождение\nметрики и обращения;
+  else (нет)
+    :Уточнение и исправления;
+  endif
+repeat while (Есть следующая потребность?) is (да) not (нет)
+stop
+@enduml

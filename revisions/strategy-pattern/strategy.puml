@@ -1,0 +1,33 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+title Strategy: делегирование алгоритма экспорта
+interface Exporter {
+  +export(text: str): str
+}
+class Report <<Context>> {
+  +strategy: Exporter
+  +render(text: str): str
+}
+class TextExporter {
+  +export(text: str): str
+}
+class HtmlExporter {
+  +export(text: str): str
+}
+Report "0..*" --> "1" Exporter : strategy
+TextExporter ..|> Exporter
+HtmlExporter ..|> Exporter
+note bottom of Exporter
+  Protocol в Python допускает структурную реализацию:
+  достаточно совместимого метода export().
+  Полый треугольник направлен к интерфейсу.
+end note
+@enduml

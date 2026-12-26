@@ -1,0 +1,42 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #31566d
+skinparam classBackgroundColor #eef6fa
+skinparam packageStyle rectangle
+
+left to right direction
+title Управление заказами: прецеденты
+actor Покупатель as C
+actor Менеджер as M
+actor "Платёжный провайдер" as P
+rectangle "Система интернет-магазина" {
+  usecase "Просмотреть каталог" as Browse
+  usecase "Изменить корзину" as Cart
+  usecase "Оформить заказ" as Order
+  usecase "Проверить и\nзарезервировать остаток" as Stock
+  usecase "Оплатить заказ" as Pay
+  usecase "Посмотреть статус" as Status
+  usecase "Запросить отмену" as Cancel
+  usecase "Обработать заказ" as Process
+  usecase "Сформировать отчёт" as Report
+}
+C -- Browse
+C -- Cart
+C -- Order
+C -- Pay
+C -- Status
+C -- Cancel
+M -- Process
+M -- Report
+P -- Pay
+Order ..> Stock : <<include>>
+note bottom of Order
+  Предусловие оформления: покупатель вошёл.
+  Оплата — отдельная операция существующего заказа.
+  Актёры вне границы, связи участия без стрелок.
+end note
+@enduml
